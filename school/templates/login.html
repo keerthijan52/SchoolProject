@@ -1,0 +1,17 @@
+{% extends 'index.html'%}
+{% block title%}
+login
+{%endblock title%}
+{% block content%}
+    <h1>This is the login page</h1>
+    <lable for="name">Name</lable>
+    <input type="text" id="name" placeholder="enter the name">
+    <label for="password">password</label>
+    <input type="password" id="password" placeholder="Enter the password">
+    <label for="conf_password">Conform password</label>
+    <input type="password" id="conf_password" placeholder="Enter the password">
+    <button type="submit">Login</button>
+    <button type="button"><a href="{%url 'Home' %}">Home</a></button>
+{% endblock content%}
+    
+    

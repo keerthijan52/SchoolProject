@@ -1,0 +1,13 @@
+*{
+    margin: 0px;
+    padding: 0PX;
+    box-sizing: border-box;
+}
+body{
+    background-color: orange;
+}
+.nav_bar{
+    width: 100vw;
+    height:40px;
+    background-color: midnightblue;
+}
