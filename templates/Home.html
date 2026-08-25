@@ -41,4 +41,30 @@
     <span class="sr-only">Next</span>
   </a>
 </div>
+<div>
+  <table class="table">
+  <thead class="thead-dark">
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">Father Name</th>
+      <th scope="col">JoinDate</th>
+      <th scope="col">Fees</th>
+    </tr>
+  </thead>
+  
+   <tbody>
+  {% for data  in data%}
+     <tr>
+     
+      <td>{{data.stu_name}}</td>
+      <td>{{data.stu_father}}</td>
+      <td>{{data.joinDate}}</td>
+      <td>{{data.fees}}</td>
+    </tr>
+    
+  
+  {%endfor %}
+</tbody>
+</table>
+</div>
 {% endblock content%}
